@@ -4,26 +4,30 @@
 Claire Cavanaugh
 
 ## App Description
-The Resume-Job Match Analyzer is a Streamlit web app that shows users how well their resume matches a specific job posting. Users paste in their resume and a job description, and the app finds the most important keywords in the posting, checks which ones appear in the resume, and gives a match score. It then lists the matched and missing keywords and shows a chart of the top terms, so users know exactly what to add or tailor before they apply.
+The Resume-Job Match Analyzer is a Streamlit web app that shows users how well their resume matches a job posting and what to change before they apply. Users upload or paste their resume, then choose from built-in sample job postings or paste their own. The app finds the most important keywords and recognized skills in the posting (including multi-word skills like "project management"), checks which ones appear in the resume, and calculates keyword, skills, and overall match scores. It explains the results, gives tailored next steps, compares the resume against several types of jobs to show the best fit, and lets users download a report.
 
 ## Intended Users
-This app is intended for college students and recent graduates applying to internships and entry-level jobs, especially those sending many applications who want a fast way to tailor their resume to each posting and get past keyword-based applicant tracking systems.
+This app is intended for college students and recent graduates applying to internships and entry-level jobs, especially those sending many applications who want a fast way to tailor their resume to each posting and get past keyword-based applicant tracking systems (ATS).
 
 ## Current Features (Implemented)
-- Two text boxes to paste a resume and a job description
-- A slider to choose how many top job keywords to check (5–30)
-- A checkbox to filter out common job-posting filler words
-- Keyword extraction that finds the most frequent meaningful terms in the job posting
-- A match score (percentage) with a progress bar and a color-coded rating
-- Side-by-side lists of matched and missing keywords
-- A bar chart and table of the top keywords, showing whether each is in the resume
+- **Resume input:** upload a PDF or TXT file, paste text, or load a sample resume
+- **Sample job postings:** 6 built-in postings (Data Analyst, Marketing, Consulting, Financial Analyst, Software Engineering, E-Discovery) selectable from a dropdown, or paste your own
+- **Keyword match:** finds the most frequent meaningful words in the posting, with a slider (5–30 keywords) and a checkbox to filter generic job words
+- **Skills match:** checks 70+ known skills, including multi-word phrases, grouped into Technical, Professional, and Business categories (filterable with a multiselect)
+- **Overall match score** with metrics, a progress bar, and a color-coded rating
+- **Keyword and skills breakdowns** showing what the resume has and is missing
+- **Bar chart** of the top keywords in the posting
+- **"What to Do Next" tips** based on the user's missing skills
+- **Compare Jobs tab:** scores the resume against every sample job and shows the best fit and biggest gap
+- **Sample Job Postings tab:** browse each posting and the skills it asks for
+- **Downloadable results report** (.txt)
+- Sidebar explaining ATS systems, how scoring works, and privacy
 
 ## Planned Features (Final Version)
-- Upload a resume as a PDF or TXT file instead of pasting text
-- Recognize multi-word skills (e.g., "project management", "data analysis")
-- Tips for where to add each missing keyword in the resume
-- Save and compare match scores across multiple job postings
-- Download a summary report of the results
+- Treat related word forms as matches (e.g., "analyze" and "analysis")
+- Suggest example bullet points for missing skills
+- Highlight where keywords appear in the resume text
+- Let users save multiple custom job postings to compare
 
 ## How to Run Locally
 ```
